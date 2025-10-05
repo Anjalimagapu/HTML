@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <label>Email:</label> 
+   <input type="email" placeholder="Please enter your email">
+
+
+   <form>
+    <label>Email:</label>
+    <input type="email">
+    <input type="submit">
+   </form>
+
+   <form>
+    <label>Email:</label>
+    <input type="email" min="11">
+    <input type="submit">
+   </form>
+
+   <form>
+    <label>Email:</label>
+    <input type="email" min="11" required>
+    <input type="submit">
+   </form>
+
+    <form>
+    <label>username:</label>
+    <input type="text" placeholder="please enter your usename" required>
+    <input type="submit">
+   </form>
+
+   <form>
+    <label>username:</label>
+    <input type="text" placeholder="please enter your usename" min="3">
+    <input type="submit">
+   </form>
+
+   <form>
+    <label>Age:</label>
+    <input type="number"  required>
+    <input type="submit">
+   </form>
+
+   <form>
+    <label>Age:</label>
+    <input type="number" min="18" required>
+    <input type="submit">
+   </form>
+
+
+   <form>
+    <label>password</label>
+    <input type="password" minlength="8" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" required>
+    <input type="submit">
+   </form>
+
+   
+   <form>
+    <label>confirm password</label>
+    <input type="password" minlength="8" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" required>
+    <input type="submit">
+   </form>
+
+   <form>
+    <label>DOB:</label>
+    <input type="date"  required>
+    <input type="submit">
+   </form>
+
+   <form>
+    <label>DOB:</label>
+    <input type="date" required min="1995-01-01" max="2003-01-01">
+    <input type="submit">
+
+<label>female</label>
+<input type="radio" name="gender" value="female">
+<label>male</label>
+<input type="radio" name="gender" value="male">
+<label>others</label>
+<input type="radio" name="gender" value="others">
+<input type="submit">
+
+
+<label>country:</label>
+<select required>
+<option>india</option>
+<option>Uk</option>
+<option>USA</option>
+</select>
+<input type="submit">
+
+<label>mob</label>
+<input type="tel" pattern="[0-9]{10}" required>
+
+
+
+  </form> 
+  --------------------------------------------------------------------------------------------------------------------
+  <form>
+    <label>Email:</label>
+    <input type="email" min="11" required>
+
+<label>username:</label>
+    <input type="text" placeholder="please enter your usename" required>
+
+<label>Age:</label>
+    <input type="number" min="18" required>
+
+    <label>password</label>
+    <input type="password" minlength="8" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" required>
+
+    <label>confirm password</label>
+    <input type="password" minlength="8" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" required>
+
+    <label>DOB:</label>
+    <input type="date" required min="1995-01-01" max="2003-01-01">
+
+    <label>female</label>
+<input type="radio" name="gender" value="female">
+<label>male</label>
+<input type="radio" name="gender" value="male">
+<label>others</label>
+<input type="radio" name="gender" value="others">
+
+<label>country:</label>
+<select required>
+<option>india</option>
+<option>Uk</option>
+<option>USA</option>
+</select>
+
+<label>mob</label>
+<input type="tel" pattern="[0-9]{10}" required>
+
+<input type="submit" value="login">
+</form>
+</body>
+</html>
